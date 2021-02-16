@@ -1,6 +1,6 @@
 A tab delimited text file.
 
-Each line as a name and one or two values.
+Each line has a name and one or two values.
 
 | name | value1 | value2 | description |
 |---|---|---|---|
